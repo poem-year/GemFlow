@@ -87,6 +87,11 @@ private:
     bool isFallingCell(int row, int col) const;
 
     GemBoard *m_model;
+    QTimeLine *m_pulse = nullptr;
+    QTimeLine *m_popup = nullptr;
+    int m_waveScore = 0;
+    int m_waveNumber = 0;
+    QPointF m_waveCell;
     int m_selRow = -1;   // 当前选中的行，-1 表示没有选中
     int m_selCol = -1;   // 当前选中的列
     Phase m_phase = Phase::Idle;
